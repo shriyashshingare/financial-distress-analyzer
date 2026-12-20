@@ -1,0 +1,22 @@
+# Chart-of-accounts mapping: inclusive account-code ranges → statement line.
+# Edit to fit a client's chart of accounts.
+lines:
+  cash:              [[1000, 1099]]
+  receivables:       [[1100, 1199]]
+  inventory:         [[1200, 1299]]
+  other_current:     [[1300, 1499]]
+  ppe_net:           [[1500, 1899]]
+  payables:          [[2000, 2099]]
+  accrued:           [[2100, 2199]]
+  short_term_debt:   [[2200, 2299]]
+  long_term_debt:    [[2500, 2799]]
+  share_capital:     [[3000, 3099]]
+  retained_opening:  [[3100, 3199]]
+  revenue:           [[4000, 4999]]
+  cogs:              [[5000, 5499]]
+  sga:               [[6000, 6899]]
+  depreciation:      [[6900, 6999]]
+  interest:          [[7000, 7099]]
+  tax:               [[7500, 7599]]
+credit_normal: [payables, accrued, short_term_debt, long_term_debt, share_capital,
+                retained_opening, revenue]

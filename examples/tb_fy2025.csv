@@ -1,0 +1,18 @@
+account,name,debit,credit
+1010,Operating bank account,2500,0
+1110,Trade receivables,7000,0
+1210,Inventory: finished goods,8000,0
+1310,Prepayments,500,0
+1510,Plant & machinery (net),20000,0
+2010,Trade payables,0,5000
+2110,Accrued expenses,0,1500
+2210,Revolving credit facility,0,3000
+2510,Term loan,0,14000
+3010,Share capital,0,6000
+3110,Retained earnings b/f,0,7550
+4010,Product sales,0,50000
+5010,Cost of goods sold,36000,0
+6010,"Selling, general & admin",9000,0
+6910,Depreciation,2000,0
+7010,Interest expense,1800,0
+7510,Income tax,250,0
